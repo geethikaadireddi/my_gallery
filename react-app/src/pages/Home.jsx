@@ -1,5 +1,14 @@
+
+
 function Home() {
-    return <h1 className="text-4xl mb-2">Home-page</h1>;
+    return (
+        <div className="home">
+            <h1 className="title"> Hiiiii guyssssss</h1>
+
+            <p className="intro">find all my favorites here!</p>
+
+        </div>
+    );
 }
 
 export default Home;
