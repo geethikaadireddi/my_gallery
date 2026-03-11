@@ -1,34 +1,34 @@
  
  import { useState, useEffect } from "react";
 
-import photo2 from "../assets/sf1.jpg";
-import photo3 from "../assets/nrml2.jpg";
-import photo4 from "../assets/bday1.jpg";
-import photo5 from "../assets/bday2.jpg";
-import photo6 from "../assets/sf2.jpg";
-import photo7 from "../assets/diwali2.jpg";
-import photo8 from "../assets/inter1.jpg";
-import photo9 from "../assets/puri1.jpg";
-import photo10 from "../assets/inter2.jpg";
-import photo11 from "../assets/inter3.jpg";
-import photo12 from "../assets/kgp1.jpg";
-import photo13 from "../assets/kgp2.jpg";
-import photo14 from "../assets/kgp3.jpg";
-import photo15 from "../assets/kgp4.jpg";
-import photo16 from "../assets/kgp5.jpg";
-import photo17 from "../assets/kgp6.jpg";
-import photo18 from "../assets/kgp7.jpg";
-import photo19 from "../assets/kolkata1.jpg";
-import photo20 from "../assets/nrml1.jpg";
-import photo21 from "../assets/nrml3.jpg";
-import photo22 from "../assets/nrml4.jpg";
-import photo23 from "../assets/nrml5.jpg";
-import photo24 from "../assets/nrml6.jpg";
-import photo25 from "../assets/nrml7.jpg";
-import photo26 from "../assets/nrml8.jpg";
-import photo27 from "../assets/nrml9.jpg";
-import photo28 from "../assets/sf3.jpg";
-import photo29 from "../assets/puri2.jpg";
+import photo2 from "../assets/sf1.jpg?w=800&format=webp&quality=70";
+import photo3 from "../assets/nrml2.jpg?w=800&format=webp&quality=70";
+import photo4 from "../assets/bday1.jpg?w=800&format=webp&quality=70";
+import photo5 from "../assets/bday2.jpg?w=800&format=webp&quality=70";
+import photo6 from "../assets/sf2.jpg?w=800&format=webp&quality=70";
+import photo7 from "../assets/diwali2.jpg?w=800&format=webp&quality=70";
+import photo8 from "../assets/inter1.jpg?w=800&format=webp&quality=70";
+import photo9 from "../assets/puri1.jpg?w=800&format=webp&quality=70";
+import photo10 from "../assets/inter2.jpg?w=800&format=webp&quality=70";
+import photo11 from "../assets/inter3.jpg?w=800&format=webp&quality=70";
+import photo12 from "../assets/kgp1.jpg?w=800&format=webp&quality=70";
+import photo13 from "../assets/kgp2.jpg?w=800&format=webp&quality=70";
+import photo14 from "../assets/kgp3.jpg?w=800&format=webp&quality=70";
+import photo15 from "../assets/kgp4.jpg?w=800&format=webp&quality=70";
+import photo16 from "../assets/kgp5.jpg?w=800&format=webp&quality=70";
+import photo17 from "../assets/kgp6.jpg?w=800&format=webp&quality=70";
+import photo18 from "../assets/kgp7.jpg?w=800&format=webp&quality=70";
+import photo19 from "../assets/kolkata1.jpg?w=800&format=webp&quality=70";
+import photo20 from "../assets/nrml1.jpg?w=800&format=webp&quality=70";
+import photo21 from "../assets/nrml3.jpg?w=800&format=webp&quality=70";
+import photo22 from "../assets/nrml4.jpg?w=800&format=webp&quality=70";
+import photo23 from "../assets/nrml5.jpg?w=800&format=webp&quality=70";
+import photo24 from "../assets/nrml6.jpg?w=800&format=webp&quality=70";
+import photo25 from "../assets/nrml7.jpg?w=800&format=webp&quality=70";
+import photo26 from "../assets/nrml8.jpg?w=800&format=webp&quality=70";
+import photo27 from "../assets/nrml9.jpg?w=800&format=webp&quality=70";
+import photo28 from "../assets/sf3.jpg?w=800&format=webp&quality=70";
+import photo29 from "../assets/puri2.jpg?w=800&format=webp&quality=70";
 
 function About() {
 

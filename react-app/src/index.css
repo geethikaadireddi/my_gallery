@@ -8,12 +8,12 @@ nav {
 }
 
 nav a {
-  color: rgb(166, 146, 146) ;
+  color: rgb(255, 255, 255) ;
   font-size: 24px;
 }
 
 .home {
-  background-image: url("./assets/Diwali.1.JPG");
+  background-image: url("./assets/Diwali.1.JPG?w=800&format=webp&quality=70");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -21,13 +21,13 @@ nav a {
 }
 
 .title {
-  font-size: 50px;
+  font-size: 45px;
   margin-top: 0;
   color: rgb(122, 8, 8);
 }
 
 .intro {
-  font-size: 23px;
+  font-size: 20px;
   margin-top: -28px;
   color: rgb(129, 66, 66);
 }
