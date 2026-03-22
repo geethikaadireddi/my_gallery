@@ -2,18 +2,49 @@ body {
   margin: 0;
 }
 
-nav {
-  background-color: rgb(21, 0, 0);
-  padding: 20px;
+.navbar{
+  display:flex;
+  gap:20px;
+  padding:15px;
+  background:black;
+
+  overflow-x:auto;          /* allows horizontal scroll */
+  scroll-behavior:smooth;   /* smooth scrolling */
 }
 
-nav a {
-  color: rgb(255, 255, 255) ;
-  font-size: 24px;
+.navbar::-webkit-scrollbar{
+  display:none;             /* hide scrollbar (clean look) */
+}
+
+.nav-item{
+  min-width:90px;           /* important for scroll */
+  flex-shrink:0;            /* prevents shrinking */
+
+  text-decoration:none;
+  color:white;
+  text-align:center;
+}
+
+.nav-item img{
+  width:80px;
+  height:80px;
+  object-fit:cover;
+  border-radius:12px;
+  cursor:pointer;
+  transition:transform 0.3s;
+}
+
+.nav-item img:hover{
+  transform:scale(1.1);
+}
+
+.nav-item p{
+  margin-top:8px;
+  font-size:14px;
 }
 
 .home {
-  background-image: url("./assets/Diwali.1.JPG?w=800&format=webp&quality=70");
+  background-image: url("./assets/homepage.jpeg?w=800&format=webp&quality=70");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -21,15 +52,15 @@ nav a {
 }
 
 .title {
-  font-size: 45px;
+  font-size: 40px;
   margin-top: 0;
-  color: rgb(122, 8, 8);
+  color: rgb(140, 124, 124);
 }
 
 .intro {
   font-size: 20px;
   margin-top: -28px;
-  color: rgb(129, 66, 66);
+  color: rgb(124, 112, 112);
 }
 
 .gallery {

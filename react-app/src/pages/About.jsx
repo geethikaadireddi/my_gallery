@@ -1,5 +1,5 @@
  
- import { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 
 import photo2 from "../assets/sf1.jpg?w=800&format=webp&quality=70";
 import photo3 from "../assets/nrml2.jpg?w=800&format=webp&quality=70";
@@ -29,6 +29,8 @@ import photo26 from "../assets/nrml8.jpg?w=800&format=webp&quality=70";
 import photo27 from "../assets/nrml9.jpg?w=800&format=webp&quality=70";
 import photo28 from "../assets/sf3.jpg?w=800&format=webp&quality=70";
 import photo29 from "../assets/puri2.jpg?w=800&format=webp&quality=70";
+import photo30 from "../assets/puri3.jpg?w=800&format=webp&quality=70";
+
 
 function About() {
 
@@ -37,8 +39,8 @@ function About() {
     photo6, photo7, photo8, photo3, photo15,
     photo11, photo22, photo13, photo14, photo19,
     photo26, photo17, photo5, photo10, photo20,
-    photo16, photo12, photo23, photo24, photo25,
-    photo21, photo27, photo28, photo29
+    photo16, photo12, photo23, photo24,
+    photo21, photo27, photo28, photo29, photo30
   ];
 
   const [selectedIndex, setSelectedIndex] = useState(null);
